@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Love & Loot: City Chase</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="hud">
+        <h1>💸 Love & Loot: City Chase</h1>
+        <p class="subtitle">GTA-inspired arcade chase for a power couple.</p>
+
+        <div class="stats">
+          <div><strong>Timer</strong><span id="timer">90</span></div>
+          <div><strong>Wallet</strong><span id="wallet">$0</span></div>
+          <div><strong>Stash Goal</strong><span id="goal">$900</span></div>
+          <div><strong>Combo</strong><span id="combo">x1.0</span></div>
+          <div><strong>Threat</strong><span id="threat">Low</span></div>
+          <div><strong>Food Cooldown</strong><span id="cooldown">Ready</span></div>
+        </div>
+
+        <div class="shop">
+          <h2>Food Distractors (press key)</h2>
+          <button data-food="wings">1 - Wings ($80 · 5s)</button>
+          <button data-food="pizza">2 - Pizza ($120 · 7s)</button>
+          <button data-food="burger">3 - Burgers ($170 · 9s)</button>
+          <button data-food="nachos">4 - Nachos ($240 · 12s)</button>
+          <p class="hint">Controls: <kbd>WASD</kbd> or <kbd>←↑↓→</kbd>, hold <kbd>Shift</kbd> to sprint.</p>
+        </div>
+
+        <div class="events" id="events"></div>
+        <button id="restart">Restart Run</button>
+      </section>
+
+      <section class="game-shell">
+        <canvas id="game" width="980" height="620" aria-label="Love and Loot game canvas"></canvas>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
